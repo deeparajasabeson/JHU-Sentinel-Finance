@@ -10,7 +10,6 @@ An autonomous agent can compress hours of research into minutes - but a financia
 🏗️ The Guardrail-Protected Agent Pipeline
 Every query passes through the same linear flow. The guardrails sit inside the compiled LangGraph - not wrapped around it - so they share the same state object and can be unit-tested independently.
 
- <img width="453" height="576" alt="image" src="https://github.com/user-attachments/assets/f3446184-0e51-4074-ac80-0a858644d603" />
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/6444d043-b3c6-46cd-8643-c37019657634" />
+<img width="453" height="576" alt="image" src="https://github.com/user-attachments/assets/f3446184-0e51-4074-ac80-0a858644d603" />
+<img width="936" height="915" alt="image" src="https://github.com/user-attachments/assets/2bb67c79-dd07-4f9f-a5d7-f7f1c997ee02" />
 <img width="732" height="900" alt="image" src="https://github.com/user-attachments/assets/60230b14-2482-445a-a55c-006b80cab0b1" />
-
