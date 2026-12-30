@@ -1,5 +1,5 @@
 # JHU-Sentinel-Finance
-<img width="1000" height="210" alt="image" src="https://github.com/user-attachments/assets/4b9bc18c-3768-4a16-be1a-61f3d19662a2" />
+<img width="1260" height="210" alt="image" src="https://github.com/user-attachments/assets/4b9bc18c-3768-4a16-be1a-61f3d19662a2" />
 <img width="1266" height="543" alt="image" src="https://github.com/user-attachments/assets/f3a8cb69-929e-4a75-bf34-4dac89eb0c8c" />
 <img width="1260" height="255" alt="image" src="https://github.com/user-attachments/assets/83086a9d-e109-4a7e-8f13-bbd14a0de4c4" />
 
