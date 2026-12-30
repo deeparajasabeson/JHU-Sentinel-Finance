@@ -6,33 +6,4 @@ An autonomous agent can compress hours of research into minutes - but a financia
 🏗️ The Guardrail-Protected Agent Pipeline
 Every query passes through the same linear flow. The guardrails sit inside the compiled LangGraph - not wrapped around it - so they share the same state object and can be unit-tested independently.
 
- USER QUERY
-     │
- ┌───▼────────────────────────┐
- │  🛡️  INPUT GUARDRAIL       │
- │  Layer 1: regex prefilter  │
- │  Layer 2: LLM classifier   │
- └───┬───────────────┬────────┘
-     │ PASS          │ BLOCK
-     ▼               ▼
- ┌──────────────┐  ┌───────────────────┐
- │  🤖 AGENT    │  │  🚫 REFUSE NODE   │
- │  (gpt-4o-mini│  │  Returns refusal  │
- │  + MCP tools)│  └───────────────────┘
- └──────┬───────┘
-        │ tool calls
- ┌──────▼───────┐   FastMCP server (port 8765)
- │  🛠️  TOOLS   │ ←── get_stock_price
- │  (ToolNode)  │ ←── get_stock_history
- └──────┬───────┘ ←── search_financial_news
-        │ loop    ←── analyze_sentiment
-        └──► AGENT ←── query_private_database (RAG)
-        │ done
- ┌──────▼──────────────┐
- │  🛡️  OUTPUT GUARDRAIL │
- │  Softening + judge  │
- └──────┬──────────────┘
-        │
- ┌──────▼──────┐
- │  ✅ RESPONSE │
- └─────────────┘
+ <img width="453" height="576" alt="image" src="https://github.com/user-attachments/assets/f3446184-0e51-4074-ac80-0a858644d603" />
