@@ -9,7 +9,7 @@ Every query passes through the same linear flow. The guardrails sit inside the c
  USER QUERY
      │
  ┌───▼────────────────────────┐
- │  🛡️  INPUT GUARDRAIL        │
+ │  🛡️  INPUT GUARDRAIL       │
  │  Layer 1: regex prefilter  │
  │  Layer 2: LLM classifier   │
  └───┬───────────────┬────────┘
